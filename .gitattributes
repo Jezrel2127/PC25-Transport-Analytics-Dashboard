@@ -1,0 +1,2 @@
+data/US_Accidents_March23.csv filter=lfs diff=lfs merge=lfs -text
+data/US_Accidents_part*.csv filter=lfs diff=lfs merge=lfs -text

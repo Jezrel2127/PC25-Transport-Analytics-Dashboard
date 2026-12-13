@@ -1,0 +1,8 @@
+﻿data/US_Accidents_March23.csv
+data/US_Accidents_part*.csv
+US_Accidents_March23.csv
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+Thumbs.db
